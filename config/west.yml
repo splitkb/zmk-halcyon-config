@@ -12,5 +12,8 @@ manifest:
     - name: zmk-halcyon-module
       remote: splitkb
       revision: main
+    - name: kb_zmk_ps2_mouse_trackpoint_driver
+      remote: splitkb
+      revision: main
   self:
     path: config
