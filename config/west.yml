@@ -11,7 +11,7 @@ manifest:
       import: app/west.yml
     - name: zmk-halcyon-module
       remote: splitkb
-      revision: main
+      revision: modules/2switch-trackpoint
     - name: kb_zmk_ps2_mouse_trackpoint_driver
       remote: splitkb
       revision: main
