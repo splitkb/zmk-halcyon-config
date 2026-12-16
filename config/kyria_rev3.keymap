@@ -17,15 +17,10 @@
 #define FUNCTION 3
 #define ADJUST   4
 
-/* RGB LEDs on VIK modules (such as mod_2switch) chained after the keyboard's LEDs */
-#ifndef HALCYON_VIK_LED_COUNT
-#define HALCYON_VIK_LED_COUNT 0
-#endif
-
 &led_strip {
-    // chain-length = <(6)>;  // Uncomment if using only underglow LEDs
-    chain-length = <(31 + HALCYON_VIK_LED_COUNT)>;
-    // chain-length = <(25 + HALCYON_VIK_LED_COUNT)>; // Uncomment if using only per-key LEDs.
+    // chain-length = <6>;  // Uncomment if using only underglow LEDs
+    chain-length = <31>;
+    // chain-length = <25>; // Uncomment if using only per-key LEDs.
 };
 
 / {
