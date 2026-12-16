@@ -1,0 +1,9 @@
+name: Build Aurora Corne firmware
+on: [push, pull_request, workflow_dispatch]
+
+jobs:
+  build:
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@main
+    with:
+      build_matrix_path: build/splitkb_aurora_corne.yaml
+      archive_name: firmware-splitkb_aurora_corne

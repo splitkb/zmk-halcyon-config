@@ -75,7 +75,7 @@ Create a fork of this repository using the `Use this template` button and select
 
 Follow the steps from the [ZMK documentation](https://zmk.dev/docs/user-setup). When you arrive at [Config Repo Setup](https://zmk.dev/docs/user-setup#config-repo-setup) step, follow the steps where you already have a ZMK config repo on github where you point to the newly cloned fork.
 
-> The aurora branch will have already setup the config. You can clear the `build.yaml` file and follow the instructions and examples below to set up your specific build.
+> The aurora branch will have already setup the config. Its prebuilt firmware for every supported keyboard is defined per keyboard in the `build/` folder, each with its own workflow in `.github/workflows/build-<keyboard>.yml`. Delete the `build/` folder and those workflows, then add your own builds to the `build.yaml` file following the instructions and examples below.
 
 # How to Configure Your Build Targets
 

@@ -1,0 +1,9 @@
+name: Build Kyria rev3 firmware
+on: [push, pull_request, workflow_dispatch]
+
+jobs:
+  build:
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@main
+    with:
+      build_matrix_path: build/kyria_rev3.yaml
+      archive_name: firmware-kyria_rev3

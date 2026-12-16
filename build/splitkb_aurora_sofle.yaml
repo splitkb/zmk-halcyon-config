@@ -1,0 +1,201 @@
+---
+include:
+- board: halcyon_dongle//zmk
+  shield: splitkb_aurora_sofle_dongle mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_dongle
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell
+  artifact-name: aurora_sofle_left_cc
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_cc_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_coincell
+  artifact-name: aurora_sofle_right_cc
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell
+  artifact-name: aurora_sofle_left_cc_oled
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n -DCONFIG_ZMK_DISPLAY=y -DCONFIG_ZMK_EXT_POWER_START=y
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_cc_oled_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_DISPLAY=y -DCONFIG_ZMK_EXT_POWER_START=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_coincell
+  artifact-name: aurora_sofle_right_cc_oled
+  cmake-args: -DCONFIG_ZMK_DISPLAY=y -DCONFIG_ZMK_EXT_POWER_START=y
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_display_epaper_forest
+  artifact-name: aurora_sofle_left_cc_epaper
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_display_epaper_forest mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_cc_epaper_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_coincell mod_display_epaper_mountain
+  artifact-name: aurora_sofle_right_cc_epaper
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_cirque_central_hw
+  artifact-name: aurora_sofle_left_cc_cirque_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_trackpoint_central_hw
+  artifact-name: aurora_sofle_left_cc_tp_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_cirque_hw_left
+  artifact-name: aurora_sofle_left_cc_cirque
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_trackpoint_hw
+  artifact-name: aurora_sofle_left_cc_tp
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_coincell mod_cirque_hw_right
+  artifact-name: aurora_sofle_right_cc_cirque
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_coincell mod_trackpoint_hw
+  artifact-name: aurora_sofle_right_cc_tp
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_encoder_left
+  artifact-name: aurora_sofle_left_cc_encoder
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_encoder_left mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_cc_encoder_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_coincell mod_encoder_right
+  artifact-name: aurora_sofle_right_cc_encoder
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_2switch
+  artifact-name: aurora_sofle_left_cc_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell mod_2switch mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_cc_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_coincell mod_2switch
+  artifact-name: aurora_sofle_right_cc_2switch
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell halcyon_nice_view_adapter nice_view
+  artifact-name: aurora_sofle_left_cc_nice_view
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_coincell halcyon_nice_view_adapter nice_view mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_cc_nice_view_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_coincell halcyon_nice_view_adapter nice_view
+  artifact-name: aurora_sofle_right_cc_nice_view
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo
+  artifact-name: aurora_sofle_left_lp
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_lp_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_lipo
+  artifact-name: aurora_sofle_right_lp
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo
+  artifact-name: aurora_sofle_left_lp_oled
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n -DCONFIG_ZMK_DISPLAY=y -DCONFIG_ZMK_EXT_POWER_START=y
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_lp_oled_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_DISPLAY=y -DCONFIG_ZMK_EXT_POWER_START=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_lipo
+  artifact-name: aurora_sofle_right_lp_oled
+  cmake-args: -DCONFIG_ZMK_DISPLAY=y -DCONFIG_ZMK_EXT_POWER_START=y
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_display_epaper_forest
+  artifact-name: aurora_sofle_left_lp_epaper
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_display_epaper_forest mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_lp_epaper_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_lipo mod_display_epaper_mountain
+  artifact-name: aurora_sofle_right_lp_epaper
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_cirque_central_hw
+  artifact-name: aurora_sofle_left_lp_cirque_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_trackpoint_central_hw
+  artifact-name: aurora_sofle_left_lp_tp_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_cirque_hw_left
+  artifact-name: aurora_sofle_left_lp_cirque
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_trackpoint_hw
+  artifact-name: aurora_sofle_left_lp_tp
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_lipo mod_cirque_hw_right
+  artifact-name: aurora_sofle_right_lp_cirque
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_lipo mod_trackpoint_hw
+  artifact-name: aurora_sofle_right_lp_tp
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_encoder_left
+  artifact-name: aurora_sofle_left_lp_encoder
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_encoder_left mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_lp_encoder_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_lipo mod_encoder_right
+  artifact-name: aurora_sofle_right_lp_encoder
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_2switch
+  artifact-name: aurora_sofle_left_lp_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo mod_2switch mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_lp_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_lipo mod_2switch
+  artifact-name: aurora_sofle_right_lp_2switch
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo halcyon_nice_view_adapter nice_view
+  artifact-name: aurora_sofle_left_lp_nice_view
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_left mod_battery_lipo halcyon_nice_view_adapter nice_view mod_cirque_central mod_trackpoint_central
+  artifact-name: aurora_sofle_left_lp_nice_view_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_to_promicro splitkb_aurora_sofle_right mod_battery_lipo halcyon_nice_view_adapter nice_view
+  artifact-name: aurora_sofle_right_lp_nice_view
